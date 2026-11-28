@@ -156,15 +156,15 @@ namespace Playnite.DesktopApp.Controls
             // Custom Actions
             var customAdded = false;
 
-            // Melcosoft: for installed games from the Melcosoft plugin, show a single "Launch another
-            // game instance" entry (in place of the per-option launch actions). The entry is rendered
-            // here so it keeps its top position, but the behavior lives in the Melcosoft extension
-            // (play option + window count prompt), invoked via reflection.
+            // Melcosoft: for installed games from the Melcosoft plugin, show a single "Launch options"
+            // entry (in place of the per-option launch actions). The entry is rendered here so it
+            // keeps its top position, but the behavior and the localized text live in the Melcosoft
+            // extension (play option + window count prompt), invoked via reflection.
             if (game.IsInstalled && game.PluginId == melcosoftPluginId)
             {
                 var anotherInstanceItem = new MenuItem
                 {
-                    Header = ResourceProvider.GetString("LOCLaunchAnotherInstance"),
+                    Header = ResourceProvider.GetString("LOCMelcosoftLaunchAnotherInstance"),
                     Icon = startIcon
                 };
                 anotherInstanceItem.Click += (s, e) => InvokeMelcosoftLaunchAnotherInstance(game);

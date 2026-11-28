@@ -772,8 +772,7 @@
     <sys:String x:Key="LOCRemoveGame">Прибрати</sys:String>
     <sys:String x:Key="LOCPlayGame">Грати</sys:String>
     <sys:String x:Key="LOCInstallGame">Встановити</sys:String>
-    <sys:String x:Key="LOCLaunchAnotherInstance">Запустити ще одне вікно гри</sys:String>
-    <sys:String x:Key="LOCUpdaterMandatoryInfo">Це оновлення лаунчера обов'язкове. Запуск, встановлення та відновлення ігор недоступні, доки його не встановлено.</sys:String>
+    <sys:String x:Key="LOCUpdaterMandatoryInfo">Доступна нова версія лаунчера. Будь ласка, встановіть оновлення, щоб продовжити.</sys:String>
     <sys:String x:Key="LOCServicesUnavailableTitle">Сервіси Melcosoft недоступні</sys:String>
     <sys:String x:Key="LOCServicesUnavailableMessage">Сервіси Melcosoft зараз недоступні або перебувають на технічному обслуговуванні. Спробуйте пізніше.</sys:String>
     <sys:String x:Key="LOCRetryLabel">Повторити</sys:String>
