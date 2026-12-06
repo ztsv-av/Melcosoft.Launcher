@@ -43,6 +43,18 @@ namespace Playnite.DesktopApp
                 }
             }
 
+            // Melcosoft: a link (playnite://, --uridata) starts the launcher with the working directory
+            // of the caller (browser, Win+R). The relative DatabasePath "library" from the default config
+            // then opens a new empty library there. Use the program folder, as the shortcut does.
+            try
+            {
+                Environment.CurrentDirectory = PlaynitePaths.ProgramPath;
+            }
+            catch (Exception)
+            {
+                // Keep the working directory of the caller.
+            }
+
             FileSystem.CreateDirectory(PlaynitePaths.JitProfilesPath);
             ProfileOptimization.SetProfileRoot(PlaynitePaths.JitProfilesPath);
             ProfileOptimization.StartProfile("desktop");
